@@ -1,0 +1,6 @@
+@A2_HostAddress = http://localhost:5210
+
+GET {{A2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
