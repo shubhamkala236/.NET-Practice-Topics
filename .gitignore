@@ -58,3 +58,20 @@ nunit-*.xml
 
 **/.vs/
 .vs
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code (optional — remove if you want to share workspace settings)
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
