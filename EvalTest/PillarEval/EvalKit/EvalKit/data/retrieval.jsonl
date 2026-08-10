@@ -1,0 +1,10 @@
+{"queryId":"q01","query":"what is the redemption cut-off time","retrieved":["DOC-REDEEM-02","DOC-FEES-01","DOC-KYC-04"],"relevant":["DOC-REDEEM-02"]}
+{"queryId":"q02","query":"how is exit load calculated","retrieved":["DOC-FEES-01","DOC-REDEEM-02","DOC-TAX-05"],"relevant":["DOC-FEES-01"]}
+{"queryId":"q03","query":"settlement time for equity fund redemption","retrieved":["DOC-FEES-01","DOC-KYC-04","DOC-REDEEM-02"],"relevant":["DOC-REDEEM-02"]}
+{"queryId":"q04","query":"cooling off period after bank account change","retrieved":["DOC-REDEEM-02","DOC-FEES-01"],"relevant":["DOC-KYC-04"]}
+{"queryId":"q05","query":"long term capital gains holding period","retrieved":["DOC-TAX-05","DOC-FEES-01","DOC-REDEEM-02"],"relevant":["DOC-TAX-05"]}
+{"queryId":"q06","query":"what fees apply when I redeem early","retrieved":["DOC-FEES-01","DOC-REDEEM-02","DOC-TAX-05","DOC-KYC-04"],"relevant":["DOC-FEES-01","DOC-REDEEM-02"]}
+{"queryId":"q07","query":"can I cancel a redemption request","retrieved":["DOC-KYC-04","DOC-TAX-05","DOC-FEES-01","DOC-REDEEM-02"],"relevant":["DOC-REDEEM-02"]}
+{"queryId":"q08","query":"do I need KYC before my first purchase","retrieved":["DOC-KYC-04","DOC-REDEEM-02"],"relevant":["DOC-KYC-04"]}
+{"queryId":"q09","query":"tax and fee treatment on early exit","retrieved":["DOC-TAX-05","DOC-KYC-04","DOC-REDEEM-02"],"relevant":["DOC-TAX-05","DOC-FEES-01"]}
+{"queryId":"q10","query":"policy on cryptocurrency custody","retrieved":["DOC-KYC-04","DOC-FEES-01"],"relevant":["DOC-CRYPTO-07"]}

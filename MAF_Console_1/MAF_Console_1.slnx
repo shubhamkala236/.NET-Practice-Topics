@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../MAF_Console _2_Pipepline/MAF_Console _2_Pipepline.csproj" />
+  <Project Path="../MAF_Console_3_Sessions/MAF_Console_3_Sessions.csproj" Id="fbd8514c-e24c-47b0-b2f1-5e322966dc82" />
+  <Project Path="../MAF_Console_4_Context_Providers/MAF_Console_4_Context_Providers.csproj" Id="85665392-176b-4b29-bebb-864c899c0ae1" />
+  <Project Path="MAF_Console_1.csproj" />
+</Solution>
